@@ -9,6 +9,7 @@ A collection of practical cybersecurity projects, security assessments, and tech
 | [Mobile Security](mobile-security/README.md) | Android Application Assessment; Mobile Device Management Policy Evaluation | Android application analysis, runtime testing, permission review, secure data handling, and enterprise mobile-management controls |
 | [Web Security](web-security/README.md) | [Helpdesk Security Assessment](web-security/helpdesk-security-assessment/README.md) and [Purr & Pour](web-security/purr-and-pour/README.md) | Web application assessment, secure development, and deployment hardening |
 | [System Hardening](system-hardening/README.md) | Debian Web Server Hardening | Linux host security, network exposure, and hardening of Apache, MariaDB, and WordPress |
+| [Network Security](network-security/README.md) | Network Segmentation and Intrusion Detection Lab | OPNsense firewall, VLAN policies, remote access, and network monitoring |
 
 ## Documentation Approach
 
