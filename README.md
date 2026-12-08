@@ -7,7 +7,7 @@ A collection of practical cybersecurity projects, security assessments, and tech
 | Subject | Projects | Technical focus |
 | --- | --- | --- |
 | [Mobile Security](mobile-security/README.md) | Android Application Assessment; Mobile Device Management Policy Evaluation | Android application analysis, runtime testing, permission review, secure data handling, and enterprise mobile-management controls |
-| [Web Security](web-security/README.md) | [Helpdesk Security Assessment](web-security/helpdesk-security-assessment/README.md) and [Purr & Pour](web-security/purr-and-pour/README.md) | Web application assessment, deployment hardening, and dependency management |
+| [Web Security](web-security/README.md) | [Helpdesk Security Assessment](web-security/helpdesk-security-assessment/README.md) and [Purr & Pour](web-security/purr-and-pour/README.md) | Web application assessment, secure development, and deployment hardening |
 
 ## Documentation Approach
 

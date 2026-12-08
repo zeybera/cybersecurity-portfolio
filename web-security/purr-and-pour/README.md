@@ -1,13 +1,22 @@
 # Purr & Pour Web Application Security
 
-The team built Purr & Pour with Angular, Spring Boot, and PostgreSQL. The deployment goal was to serve the application over HTTPS while keeping the API and database off the public interface.
+The team built and deployed a reservation platform for a cat café. The goal was to let guests manage their own bookings while keeping staff operations and account administration behind server-enforced role boundaries.
 
-## Security Controls
+## Key Work
 
-- **Transport.** Nginx redirected HTTP to HTTPS and proxied application traffic.
-- **Service exposure.** The Spring Boot API and PostgreSQL database had no publicly exposed ports in the deployment configuration. Browser requests reached the API through Nginx.
-- **Dependency management.** The team used Dependabot for dependency updates and CycloneDX to generate a software bill of materials. GitHub Actions supported project automation.
+- **Access control.** Enforced role and booking-ownership checks in Spring Security and protected account administration against self-lockout and removal of the last active administrator.
+- **Authentication and sessions.** Implemented salted PBKDF2 password hashing, layered login throttling, session rotation, and CSRF protection.
+- **Deployment.** Served the application over HTTPS through Nginx, isolated the API and database, and hardened the containers and deployment host.
+- **Verification and delivery.** Added automated tests for authorization and security configuration. Used GitHub Actions, Dependabot, and CycloneDX for dependency checks and inventory.
+
+## Selected Verification
+
+- Confirmed that a customer account could not access administrator functions.
+- Checked that malformed requests received a generic error and that denied requests were recorded in the security logs.
+- Verified active firewall, SSH protection, and configuration auditing on the deployment host.
 
 ## Tools
 
-Angular, Spring Boot, PostgreSQL, Nginx, Docker Compose, GitHub Actions, Dependabot, and CycloneDX.
+Angular, Spring Boot, Spring Security, PostgreSQL, Flyway, Nginx, Docker Compose, GitHub Actions, Dependabot, and CycloneDX.
+
+[Read the architecture and security implementation details](docs/security-implementation.md).

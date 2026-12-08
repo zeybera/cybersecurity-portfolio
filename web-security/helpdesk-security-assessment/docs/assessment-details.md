@@ -19,5 +19,6 @@ The observed backend interruption occurred during an authenticated test. The una
 - **Access control.** The application denied the tested cross-account ticket and comment requests and blocked the tested privileged actions for standard users. Internal notes were withheld from the standard user view.
 - **Sessions and CSRF.** The session identifier changed at login, and the application rejected the previous session after logout. The tested comment action required a valid CSRF token.
 - **Input handling.** The selected SQL injection checks produced no observed bypass or unauthorized change. The tested stored XSS inputs rendered as text without observed script execution.
+- **Security configuration.** The team observed security headers and cache restrictions on API responses. The tested external origin was denied, and error responses did not disclose internal details. The team recorded an informational observation about unnecessary HTTP method support on the static landing page.
 
 These observations apply to the scenarios and local deployment tested.
