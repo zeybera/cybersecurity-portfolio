@@ -4,10 +4,10 @@ Two practical projects covering Android application assessment and enterprise mo
 
 ## Projects
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| [Android Application Security Assessment](android-application-assessment/README.md) | APK analysis, runtime testing, Android components, storage, WebViews, cryptography, and permissions | Completed team assessment |
-| [Mobile Device Management Policy Evaluation](mdm-policy-evaluation/README.md) | SOTI MobiControl, enrollment, work profiles, application distribution, and compliance controls | Completed trial-console evaluation |
+| Project | Focus |
+| --- | --- |
+| [Android Application Security Assessment](android-application-assessment/README.md) | APK analysis, runtime testing, Android components, storage, WebViews, cryptography, and permissions |
+| [Mobile Device Management Policy Evaluation](mdm-policy-evaluation/README.md) | SOTI MobiControl, enrollment, work profiles, application distribution, and compliance controls |
 
 ## Technical Highlights
 

@@ -2,8 +2,6 @@
 
 Evaluation of SOTI MobiControl configuration options for mobile-device security and business-data management.
 
-**Status:** Completed trial-console evaluation
-
 ## Key Work
 
 - Inspected enrollment and management options across supported device platforms.
@@ -25,7 +23,7 @@ SOTI MobiControl trial administration console and an Android emulator.
 
 ## Evaluation Scope
 
-The evaluation covers console configuration and selected vendor-documented capabilities. Android-emulator enrollment did not succeed, so the results do not claim device-level enforcement, remote-action, or software-delivery validation.
+The evaluation covered SOTI MobiControl’s trial console. Policy enforcement was not verified on an enrolled device.
 
 ## Technical Documentation
 

@@ -2,8 +2,6 @@
 
 Team-based security assessment of deliberately vulnerable Android applications using APK extraction, static analysis, manual code review, and selected runtime tests.
 
-**Status:** Completed lab assessment
-
 **Environment:** Android 13 emulator with DIVA, InsecureShop, AndroGoat, Allsafe, and InsecureBankv2
 
 ## Key Work
