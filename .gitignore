@@ -1,0 +1,22 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Private assessment material and raw application artifacts
+**/private/
+**/raw-evidence/
+**/scanner-exports/
+*.apk
+*.aab
+*.apks
+*.dex
+*.jar
+*.db
+*.sqlite
+*.sqlite3
+*.jks
+*.keystore
+*.pem
+*.key
+.env
+.env.*
